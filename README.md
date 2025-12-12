@@ -164,7 +164,6 @@ Modify these in the notebook:
 **Expected runtime:** ~5-10 minutes for 1000 samples (machine-dependent)
 
 **Troubleshooting:**
-- If you get "RiemannSurface" errors, the curve might be singular - the script automatically skips these
 - Failed samples are tracked and reported at the end
 - Typical success rate: 90-95% of generated curves
 
